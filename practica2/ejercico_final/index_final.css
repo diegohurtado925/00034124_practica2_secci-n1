@@ -25,11 +25,12 @@ li:has(a) {
 
 .container {
     display: grid;
-    grid-template-columns: 
-    repeat(3, 1fr);
+    grid-template-columns:
+        repeat(3, 1fr);
 
 
 }
+
 .item {
     border: 2px solid black;
     padding: 10px;
