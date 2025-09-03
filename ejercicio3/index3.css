@@ -1,0 +1,34 @@
+/* Universal */
+* {
+    box-sizing: border-box;
+}
+
+/* Type or Tag */
+p {
+    margin-block: 1.5rem;
+}
+
+/* Classname */
+.class {
+    text-decoration: underline;
+}
+
+/* ID */
+#id {
+    font-family: monospace;
+}
+
+/* Relational */
+li:has(a) {
+    display: flex;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 
+    1fr 1fr
+    minmax(100px, 1fr) 3fr
+    repeat(5, 1fr)
+    50px auto 100px 1fr;
+}
+

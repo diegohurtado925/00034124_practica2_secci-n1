@@ -1,0 +1,53 @@
+/* Universal */
+* {
+    box-sizing: border-box;
+}
+
+/* Type or Tag */
+p {
+    margin-block: 1.5rem;
+}
+
+/* Classname */
+.class {
+    text-decoration: underline;
+}
+
+/* ID */
+#id {
+    font-family: monospace;
+}
+
+/* Relational */
+li:has(a) {
+    display: flex;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 
+    repeat(3, 1fr);
+
+
+}
+.item {
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+    background-color: lightblue;
+}
+
+.item img {
+    width: 50%;
+    height: auto;
+}
+
+header {
+    background-color: darkgray;
+    padding: 10px;
+    text-align: center;
+}
+
+h1 {
+    font: bold 24px Arial, sans-serif;
+}
